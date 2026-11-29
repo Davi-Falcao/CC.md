@@ -132,3 +132,6 @@ Agora, consideramos espaços amostrais **finitos, não necessariamente equiprov�
 		$$P(A) = \underbrace{\frac{1}{k} + \cdots + \frac{1}{k}}_{r \text{ parcelas}} = \frac{r}{k} = \frac{\#A}{\#\Omega}.$$
 	- Portanto, a abordagem clássica é um **caso particular**: em geral, somamos as probabilidades; quando elas são iguais, basta dividir a quantidade de casos favoráveis pela quantidade de casos possíveis.
 	- Veja também: [[Classificação dos Espaços Amostrais]].
+
+>[!cite] Fontes:
+> **Slides da Professora Grayci Mary - 26.2**

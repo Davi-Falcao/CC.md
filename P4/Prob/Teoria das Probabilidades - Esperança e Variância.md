@@ -108,4 +108,4 @@ Considere $X$: número de peças produzidas por minuto, com a seguinte função 
 	$$\operatorname{Var}(\sqrt{5}X-1) = (\sqrt{5})^2\operatorname{Var}(X) = 5\cdot0{,}7475 = 3{,}7375.$$
 
 >[!cite] Fontes:
-> **Slides de Variáveis Aleatórias Discretas — Esperança e Variância** (`Esperanca_variancia_vad_1.pdf`).
+> **Slides da Professora Grayci Mary — Variáveis Aleatórias Discretas: Esperança e Variância** (`Esperanca_variancia_vad_1.pdf`).

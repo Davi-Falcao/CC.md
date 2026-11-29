@@ -202,3 +202,6 @@ Os exercícios abaixo correspondem aos Exemplos 1 a 5 dos slides de Probabilidad
 				$$P(A^c \cap B) = [1 - P(A)] \cdot P(B) = \frac{3}{8} \cdot \frac{3}{4} = \frac{9}{32}.$$
 		- (d) Nenhum resolver é o complementar de pelo menos um resolver. Pela lei de De Morgan:
 			$$P(A^c \cap B^c) = 1 - P(A \cup B) = 1 - \frac{29}{32} = \frac{3}{32} \simeq 0{,}09.$$
+
+>[!cite] Fontes:
+> **Slides da Professora Grayci Mary - 26.2**

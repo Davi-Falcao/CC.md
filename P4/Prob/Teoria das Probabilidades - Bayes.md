@@ -168,3 +168,6 @@ $$
 $$
 
 **Interpretação:** Dois resultados iguais a $1$ são $9$ vezes mais prováveis com o dado viciado do que com o honesto, pois $(1/4)/(1/36)=9$. Como os dados tinham a mesma chance inicial de serem escolhidos, a probabilidade final do viciado é $9/(9+1)=90\%$.
+
+>[!cite] Fontes:
+> **Slides da Professora Grayci Mary - 26.2**
