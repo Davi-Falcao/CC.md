@@ -136,3 +136,6 @@ Seja $A$ e $B$ eventos quaisquer contidos em um espaço amostral $\Omega$.
 				$$P((A \cap B^c) \cup (A^c \cap B)) = 0{,}7 + 0{,}4 - 2 \cdot 0{,}3 = 0{,}5.$$
 			- Também podemos visualizar o cálculo pelas duas possibilidades:
 				$$P((A \cap B^c) \cup (A^c \cap B)) = (0{,}7 - 0{,}3) + (0{,}4 - 0{,}3) = 0{,}4 + 0{,}1 = 0{,}5.$$
+
+>[!cite] Fontes:
+> **Slides da Professora Grayci Mary - 26.2**
